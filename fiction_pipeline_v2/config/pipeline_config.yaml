@@ -1,0 +1,80 @@
+# Fiction Pipeline v2.0 - Main Configuration
+
+# Story metadata
+story_metadata:
+  title: ""  # Will be extracted from outline
+  author: ""  # From environment or config
+  genre: ""  # Optional
+  target_word_count: 50000
+
+# File paths
+paths:
+  input:
+    outline: "input/story_outline.txt"
+    style: "input/writing_style.txt"
+
+  output:
+    base: "output"
+    chapter_plans: "output/chapter_plans"
+    scene_plans: "output/scene_plans"
+    scene_contexts: "output/scene_contexts"
+    scenes: "output/scenes"
+    chapters: "output/chapters"
+    final_manuscript: "output/final_manuscript"
+    logs: "output/logs"
+
+  database:
+    base: "database"
+
+# Stage configuration
+stage_config:
+  01_validate:
+    strict_mode: true
+    min_outline_words: 5000
+    max_outline_words: 10000
+    min_chapters: 10
+
+  07_chapter_plans:
+    words_per_plan: 1000
+
+  08_scene_plans:
+    words_per_plan: 300
+    scenes_per_chapter: 3
+
+  10_generation:
+    words_per_scene: 800
+    max_retries: 2
+    rate_limit_delay: 1
+
+  12_editing:
+    preserve_plot: true
+
+# Validation settings
+validation:
+  scene_level:
+    strict_names: true
+    check_timeline: true
+    check_knowledge: true
+    check_emotions: true
+    check_world_rules: true
+
+  chapter_level:
+    check_transitions: true
+    check_arc: true
+    check_plot_threads: true
+
+  final:
+    comprehensive: true
+    check_all_threads_resolved: true
+
+# Cost controls
+cost_controls:
+  max_cost: 50.00
+  alert_threshold: 30.00
+  track_usage: true
+
+# Logging
+logging:
+  level: INFO
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  file: "output/logs/pipeline.log"

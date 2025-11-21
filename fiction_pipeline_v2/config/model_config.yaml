@@ -1,0 +1,57 @@
+# Fiction Pipeline v2.0 - Model Configuration
+
+# Claude configuration (prose generation ONLY)
+claude:
+  model: "claude-sonnet-4-5-20250929"
+  usage:
+    - scene_generation
+  temperature:
+    scene_generation: 0.8
+    scene_rewrite: 0.8
+  max_tokens: 16000
+
+  # Pricing (per million tokens)
+  pricing:
+    input: 3.0
+    output: 15.0
+
+# Gemini configuration (all other tasks)
+gemini:
+  model: "gemini-2.5-pro"
+  usage:
+    - extraction
+    - database_building
+    - planning
+    - validation
+    - editing
+  temperature:
+    extraction: 0.3
+    database_building: 0.4
+    planning: 0.5
+    validation: 0.2
+    editing: 0.5
+    verification: 0.2
+  max_output_tokens: 16384
+
+  # Pricing (approximate)
+  pricing:
+    input: 0.075
+    output: 0.30
+
+# Rate limiting
+rate_limits:
+  claude:
+    requests_per_minute: 50
+    tokens_per_minute: 40000
+    delay_between_calls: 1
+
+  gemini:
+    requests_per_minute: 60
+    delay_between_calls: 0.5
+
+# Retry configuration
+retry:
+  max_attempts: 3
+  min_wait: 4
+  max_wait: 60
+  exponential_base: 2

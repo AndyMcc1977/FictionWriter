@@ -1,0 +1,20 @@
+# Fiction Pipeline v2.0 Dependencies
+
+# AI APIs
+anthropic>=0.40.0              # Claude Sonnet 4.5
+google-generativeai>=0.8.0     # Gemini 2.5 Pro
+
+# Document Processing
+python-docx>=1.1.0             # DOCX creation/editing
+PyPDF2>=3.0.0                  # PDF generation (optional)
+
+# Configuration & Data
+pyyaml>=6.0.1                  # YAML config parsing
+jsonschema>=4.23.0             # JSON validation
+python-dotenv>=1.0.0           # Environment variables
+
+# Utilities
+tenacity>=8.5.0                # Retry logic
+requests>=2.31.0               # HTTP requests
+tqdm>=4.66.0                   # Progress bars
+colorama>=0.4.6                # Colored output

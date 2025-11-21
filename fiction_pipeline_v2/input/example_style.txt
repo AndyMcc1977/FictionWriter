@@ -1,0 +1,50 @@
+# Writing Style Guide
+
+## Voice and Tone
+
+Write in third-person limited POV, primarily following Jack Mercer. The tone should be noir-influenced but not parodic - serious, atmospheric, with occasional dry humor.
+
+## Prose Style
+
+- Favor concrete, specific details over abstractions
+- Use sensory details to establish atmosphere (fog, gaslight, smells of the city)
+- Keep sentences varied in length - mix short punchy sentences with longer, more complex ones
+- Avoid purple prose - be evocative but not overwrought
+
+## Dialogue
+
+- Characters should have distinct voices
+- Jack is direct, uses detective jargon, occasional dry wit
+- Mary speaks with Irish-influenced patterns, more emotional
+- Upper-class characters use more formal language
+- Avoid dialect spelling - suggest accents through rhythm and word choice
+
+## Period Authenticity
+
+- 1889 San Francisco - no anachronisms in technology or language
+- Characters should behave according to period social norms
+- Be aware of class distinctions, ethnic tensions of the era
+- Use period-appropriate slang sparingly
+
+## Pacing
+
+- Action scenes should be tight and fast
+- Investigation scenes can be more methodical
+- Emotional scenes should breathe
+- End chapters with hooks
+
+## Themes
+
+- Corruption vs. justice
+- Trust and betrayal
+- Class divisions
+- Redemption
+- The cost of integrity
+
+## What to Avoid
+
+- Info dumps - weave information naturally
+- Clichés - find fresh ways to describe things
+- Head-hopping - stay in Jack's POV
+- Modern sensibilities imposed on historical characters
+- Excessive violence or graphic content

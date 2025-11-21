@@ -1,0 +1,121 @@
+# Fiction Pipeline v2.0 - Validation Rules
+
+# Character name validation
+character_names:
+  severity: critical
+  rules:
+    - name: forbidden_names
+      description: "Never use names in the 'never_use' list"
+      action: fail
+
+    - name: narration_names
+      description: "Use 'use_in_narration' name in narrative text"
+      action: warn
+
+    - name: dialogue_names
+      description: "Use appropriate names in dialogue"
+      action: warn
+
+# Timeline validation
+timeline:
+  severity: medium
+  rules:
+    - name: chronological_order
+      description: "Events must be in chronological order"
+      action: fail
+
+    - name: duration_accuracy
+      description: "Scene duration must match plan"
+      tolerance: 0.25
+      action: warn
+
+    - name: travel_time
+      description: "Characters must have realistic travel time"
+      action: warn
+
+    - name: no_paradoxes
+      description: "No character can be in two places at once"
+      action: fail
+
+# Character knowledge validation
+character_knowledge:
+  severity: high
+  rules:
+    - name: no_future_knowledge
+      description: "Characters cannot know things they haven't learned"
+      action: fail
+
+    - name: remember_learned
+      description: "Characters should reference things they know"
+      action: warn
+
+    - name: false_beliefs
+      description: "Characters should act on false beliefs until corrected"
+      action: warn
+
+# Emotional arc validation
+emotional_arcs:
+  severity: medium
+  rules:
+    - name: continuity
+      description: "Emotional states must flow naturally"
+      action: warn
+
+    - name: arc_progress
+      description: "Character arcs must progress as planned"
+      action: warn
+
+    - name: motivation_consistency
+      description: "Actions must align with motivations"
+      action: warn
+
+# World rules validation
+world_rules:
+  severity: high
+  rules:
+    - name: technology_limits
+      description: "Technology must match time period"
+      action: fail
+
+    - name: social_norms
+      description: "Characters should follow social norms or have reason not to"
+      action: warn
+
+    - name: physical_laws
+      description: "Physical laws must be consistent"
+      action: fail
+
+# Mandatory elements validation
+mandatory_elements:
+  severity: high
+  rules:
+    - name: required_present
+      description: "All mandatory elements must appear in scene"
+      action: fail
+
+    - name: plot_points
+      description: "Required plot points must be addressed"
+      action: fail
+
+# Scene continuity validation
+scene_continuity:
+  severity: medium
+  rules:
+    - name: location_consistency
+      description: "Characters must be in correct locations"
+      action: fail
+
+    - name: object_tracking
+      description: "Objects must be where they were left"
+      action: warn
+
+    - name: relationship_continuity
+      description: "Relationships must reflect recent interactions"
+      action: warn
+
+# Word count validation
+word_count:
+  severity: low
+  tolerance: 0.25
+  min_multiplier: 0.75
+  max_multiplier: 1.25
