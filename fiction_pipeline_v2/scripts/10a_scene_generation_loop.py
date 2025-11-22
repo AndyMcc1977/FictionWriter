@@ -294,7 +294,7 @@ Begin:
 
     def _validate_scene(self, scene_text: str, scene_context: Dict) -> ValidationResult:
         """Validate scene using Gemini."""
-        from scripts._10c_validate_scene import validate_scene_with_gemini
+        from scripts import validate_scene_with_gemini
         return validate_scene_with_gemini(self.model_handler, scene_text, scene_context)
 
     def _build_rewrite_request(self, validation: ValidationResult) -> str:

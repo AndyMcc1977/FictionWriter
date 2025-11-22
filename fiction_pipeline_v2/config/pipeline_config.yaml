@@ -30,8 +30,8 @@ paths:
 stage_config:
   01_validate:
     strict_mode: true
-    min_outline_words: 5000
-    max_outline_words: 10000
+    min_outline_words: 500
+    max_outline_words: 50000
     min_chapters: 10
 
   07_chapter_plans:

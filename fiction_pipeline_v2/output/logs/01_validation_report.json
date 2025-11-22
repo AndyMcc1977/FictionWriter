@@ -1,0 +1,21 @@
+{
+  "status": "FAIL",
+  "checks": {
+    "outline": {
+      "valid": true,
+      "word_count": 938,
+      "chapter_count": 20
+    },
+    "style_guide": {
+      "valid": true,
+      "word_count": 252
+    },
+    "api_keys": {
+      "valid": false,
+      "error": "ANTHROPIC_API_KEY not set; GOOGLE_API_KEY not set"
+    },
+    "config": {
+      "valid": true
+    }
+  }
+}
